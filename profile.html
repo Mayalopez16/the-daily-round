@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Daily Round | The Daily Round</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="logo" href="index.html"><img src="images/logo-wordmark-header.svg" alt="The Daily Round"></a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="directory.html">Directory</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Our Team</a>
+        <a href="profile.html" aria-current="page">Log In/Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page profile">
+    <h1 class="page-title">My Daily Round</h1>
+    <h2 class="band">Saved Places</h2>
+
+    <div class="side-layout">
+      <aside class="side-panel side-panel--filters side-panel--profile">
+        <form class="filters" aria-label="Filter saved places">
+          <h2 class="filter-title">Filter by Category</h2>
+
+          <div class="opts opts--visited">
+            <label class="opt opt--big"><input type="checkbox"> Visited</label>
+            <label class="opt opt--big"><input type="checkbox"> Not Visited</label>
+          </div>
+
+          <fieldset class="filter-group" style="border:0">
+            <h2>Community <img src="images/icon-community.svg" alt="" width="56" height="67"></h2>
+            <div class="opts">
+              <label class="opt"><input type="checkbox"> All Community</label>
+              <label class="opt"><input type="checkbox"> Food/Drink</label>
+              <label class="opt"><input type="checkbox"> Museums</label>
+              <label class="opt"><input type="checkbox"> Public Parks</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="filter-group" style="border:0">
+            <h2>Live Music <img src="images/icon-concert.svg" alt="" width="67" height="69"></h2>
+            <div class="opts">
+              <label class="opt"><input type="checkbox"> All Live Music</label>
+              <label class="opt"><input type="checkbox"> Music Festivals</label>
+              <label class="opt opt--wrap"><input type="checkbox"> <span>Performing Arts Theaters</span></label>
+              <label class="opt"><input type="checkbox"> Plazas</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="filter-group filter-group--maker" style="border:0">
+            <h2>Makerspace <img src="images/icon-instruments.svg" alt="" width="58" height="73"></h2>
+            <div class="opts">
+              <label class="opt"><input type="checkbox"> All Makerspace</label>
+              <label class="opt"><input type="checkbox"> Music Organizations</label>
+              <label class="opt"><input type="checkbox"> Open Studios</label>
+              <label class="opt"><input type="checkbox"> Public Libraries</label>
+            </div>
+          </fieldset>
+
+          <button class="opt opt--clear" type="reset"><span class="box"></span> Uncheck All</button>
+        </form>
+      </aside>
+
+      <!-- Filled in by profile.js with the places saved from the Directory -->
+      <ol class="dir-list saved-list" aria-live="polite"></ol>
+    </div>
+  </main>
+
+  <script src="saved.js" defer></script>
+  <script src="profile.js" defer></script>
+
+  <footer class="site-footer" style="--gap: 289px">
+    <div class="site-footer__inner">
+      <a class="to-top" href="#top" aria-label="Back to top"><span>&gt;</span></a>
+      <img class="footer-logo" src="images/logo-wordmark-footer.svg" alt="The Daily Round">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="team.html">Contact Us</a>
+        <a href="directory.html">Directory</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="footer-login" href="profile.html">Log In/Sign Up</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

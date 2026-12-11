@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Directory | The Daily Round</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="logo" href="index.html"><img src="images/logo-wordmark-header.svg" alt="The Daily Round"></a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="directory.html" aria-current="page">Directory</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Our Team</a>
+        <a href="profile.html">Log In/Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="side-layout">
+
+      <!-- Left column: filters + sign-up prompt -->
+      <div>
+        <aside class="side-panel side-panel--filters">
+          <h1>Directory</h1>
+
+          <form class="filters" aria-label="Filter by category">
+            <fieldset class="filter-group" style="border:0">
+              <h2>Community <img src="images/icon-community.svg" alt="" width="56" height="67"></h2>
+              <div class="opts">
+                <label class="opt"><input type="checkbox"> All Community</label>
+                <label class="opt"><input type="checkbox"> Food/Drink</label>
+                <label class="opt"><input type="checkbox"> Museums</label>
+                <label class="opt"><input type="checkbox"> Public Parks</label>
+              </div>
+            </fieldset>
+
+            <fieldset class="filter-group" style="border:0">
+              <h2>Live Music <img src="images/icon-concert.svg" alt="" width="67" height="69"></h2>
+              <div class="opts">
+                <label class="opt"><input type="checkbox"> All Live Music</label>
+                <label class="opt"><input type="checkbox"> Music Festivals</label>
+                <label class="opt opt--wrap"><input type="checkbox"> <span>Performing Arts Theaters</span></label>
+                <label class="opt"><input type="checkbox"> Plazas</label>
+              </div>
+            </fieldset>
+
+            <fieldset class="filter-group filter-group--maker" style="border:0">
+              <h2>Makerspace <img src="images/icon-instruments.svg" alt="" width="58" height="73"></h2>
+              <div class="opts">
+                <label class="opt"><input type="checkbox"> All Makerspace</label>
+                <label class="opt"><input type="checkbox"> Music Organizations</label>
+                <label class="opt"><input type="checkbox"> Open Studios</label>
+                <label class="opt"><input type="checkbox"> Public Libraries</label>
+              </div>
+            </fieldset>
+
+            <!-- A native reset button clears every checkbox, no JavaScript needed -->
+            <button class="opt opt--clear" type="reset"><span class="box"></span> Uncheck All</button>
+          </form>
+        </aside>
+
+        <aside class="side-panel side-panel--cta">
+          <p>New to Milwaukee? Don’t forget to create a “My Daily Round” account to save your favorite spots!</p>
+          <a class="tab" href="profile.html">Sign Up Here!</a>
+        </aside>
+      </div>
+
+      <!-- Right column: event list -->
+      <ol class="dir-list">
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Arts @ Large</h3>
+            <p class="dir-card__type">J.A.M (Join the Art Making)</p>
+            <p class="dir-card__when">Dec 15, 2160 &nbsp;|&nbsp; 6:00 p.m. – 9:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Arts @ Large"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--instruments" src="images/card-icon-instruments.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Blue Note Café</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 27, 2160 &nbsp;|&nbsp; 9:00 a.m. to 5:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Blue Note Café"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--community" src="images/card-icon-community.svg" alt="">
+        </li>
+
+        <li class="dir-card" id="circle-of-fifths">
+          <div class="dir-card__body">
+            <h3>Circle of Fifths (CiFi Stage)</h3>
+            <p class="dir-card__type">Folk Fridays</p>
+            <p class="dir-card__when">Dec 12, 2160 &nbsp;|&nbsp; 2:00 p.m. to 6:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Circle of Fifths (CiFi Stage)"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--concert" src="images/card-icon-concert.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Civic Music MKE</h3>
+            <p class="dir-card__type">KIDS MUSICFEST</p>
+            <p class="dir-card__when">Dec 29, 2160 &nbsp;|&nbsp; 9:30 a.m. – 11:30 a.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Civic Music MKE"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--instruments" src="images/card-icon-instruments.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>First Note Library</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 18, 2160 &nbsp;|&nbsp; 9:00 a.m. to 7:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save First Note Library"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--instruments" src="images/card-icon-instruments.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Harbor View Plaza</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 23, 2160 &nbsp;|&nbsp; 9:30 a.m. – 11:30 a.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Harbor View Plaza"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--concert" src="images/card-icon-concert.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Jackson Park</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 20, 2160 &nbsp;|&nbsp; 9:30 a.m. – 11:30 a.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Jackson Park"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--community" src="images/card-icon-community.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Marcus Performing Arts Center</h3>
+            <p class="dir-card__type">Thee Phantom &amp; The Illharmonic Orchestra</p>
+            <p class="dir-card__when">Dec 30, 2160 &nbsp;|&nbsp; 7:30 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Marcus Performing Arts Center"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--concert" src="images/card-icon-concert.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Medley Park</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 17, 2160 &nbsp;|&nbsp; 9:30 a.m. – 11:30 a.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Medley Park"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--community" src="images/card-icon-community.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Milwaukee Art Museum</h3>
+            <p class="dir-card__type">Thursday Nights at MAM</p>
+            <p class="dir-card__when">Every Thursday &nbsp;|&nbsp; 4:00 p.m. – 8:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Milwaukee Art Museum"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--community" src="images/card-icon-community.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Milwaukee Public Library</h3>
+            <p class="dir-card__type">The Art of Community</p>
+            <p class="dir-card__when">Dec 19, 2160 &nbsp;|&nbsp; 9:00 a.m. to 5:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Milwaukee Public Library"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--instruments" src="images/card-icon-instruments.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Mondays at the Medley</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 22, 2160 &nbsp;|&nbsp; 4:00 p.m. – 8:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Mondays at the Medley"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--concert" src="images/card-icon-concert.svg" alt="">
+        </li>
+
+        <li class="dir-card" id="musical-instrument-museum">
+          <div class="dir-card__body">
+            <h3>Musical Instrument Museum</h3>
+            <p class="dir-card__type">MIMkids Mini Music Makers</p>
+            <p class="dir-card__when">Dec 16, 2160 &nbsp;|&nbsp; 9:30 a.m. – 11:30 a.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Musical Instrument Museum"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--community" src="images/card-icon-community.svg" alt="">
+        </li>
+
+        <li class="dir-card" id="open-note-collective">
+          <div class="dir-card__body">
+            <h3>Open Note Collective</h3>
+            <p class="dir-card__type">DIY Kalimba Workshop</p>
+            <p class="dir-card__when">Dec 13, 2160 &nbsp;|&nbsp; 10:00 a.m. to 3:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Open Note Collective"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--instruments" src="images/card-icon-instruments.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Spotlight Music Theatre</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 26, 2160 &nbsp;|&nbsp; 7:30 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Spotlight Music Theatre"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--concert" src="images/card-icon-concert.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Summerfest</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 28, 2160 &nbsp;|&nbsp; 8:00 p.m. – 10:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Summerfest"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--concert" src="images/card-icon-concert.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>The Audio Loft</h3>
+            <p class="dir-card__type">Event</p>
+            <p class="dir-card__when">Dec 21, 2160 &nbsp;|&nbsp; 9:00 a.m. to 7:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save The Audio Loft"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--instruments" src="images/card-icon-instruments.svg" alt="">
+        </li>
+
+        <li class="dir-card">
+          <div class="dir-card__body">
+            <h3>Vendetta Coffee Bar</h3>
+            <p class="dir-card__type">Jazz by Jeanne Marie Farinelli</p>
+            <p class="dir-card__when">Dec 24, 2160 &nbsp;|&nbsp; 8:00 p.m. – 10:00 p.m.</p>
+            <button class="dir-card__save" type="button" aria-label="Save Vendetta Coffee Bar"><img src="images/icon-bookmark.svg" alt=""></button>
+          </div>
+          <img class="dir-card__icon dir-card__icon--community" src="images/card-icon-community.svg" alt="">
+        </li>
+
+      </ol>
+    </div>
+  </main>
+
+  <script src="saved.js" defer></script>
+  <script src="directory.js" defer></script>
+
+  <footer class="site-footer" style="--gap: 262px">
+    <div class="site-footer__inner">
+      <a class="to-top" href="#top" aria-label="Back to top"><span>&gt;</span></a>
+      <img class="footer-logo" src="images/logo-wordmark-footer.svg" alt="The Daily Round">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="team.html">Contact Us</a>
+        <a href="directory.html">Directory</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="footer-login" href="profile.html">Log In/Sign Up</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | The Daily Round</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="logo" href="index.html"><img src="images/logo-wordmark-header.svg" alt="The Daily Round"></a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="directory.html">Directory</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="team.html">Our Team</a>
+        <a href="profile.html">Log In/Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">Gallery</h1>
+
+    <!-- Click a photo to see it larger. Click outside it or the × to close. -->
+    <section class="gallery-section">
+      <h2 class="band">Community Photos</h2>
+      <p class="gallery-intro">Click a photo from our Community Events to see it larger.</p>
+      <div class="photo-row">
+        <a class="photo" href="#photo-c1"><img src="images/community-1.jpg" alt="Community event photo 1"></a>
+        <a class="photo" href="#photo-c2"><img src="images/community-2.jpg" alt="Community event photo 2"></a>
+        <a class="photo" href="#photo-c3"><img src="images/community-3.jpg" alt="Community event photo 3"></a>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <h2 class="band">Live Music Photos</h2>
+      <p class="gallery-intro">Click a photo from our Live Music Events to see it larger.</p>
+      <div class="photo-row">
+        <a class="photo" href="#photo-l1"><img src="images/live-music-1.jpg" alt="Live music event photo 1"></a>
+        <a class="photo" href="#photo-l2"><img src="images/live-music-2.jpg" alt="Live music event photo 2"></a>
+        <a class="photo" href="#photo-l3"><img src="images/live-music-3.jpg" alt="Live music event photo 3"></a>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <h2 class="band">Makerspace Photos</h2>
+      <p class="gallery-intro">Click a photo from our Makerspace Events to see it larger.</p>
+      <div class="photo-row">
+        <a class="photo" href="#photo-m1"><img src="images/makerspace-1.jpg" alt="Makerspace event photo 1"></a>
+        <a class="photo" href="#photo-m2"><img src="images/makerspace-2.jpg" alt="Makerspace event photo 2"></a>
+        <a class="photo photo--zoomed-out" href="#photo-m3"><img src="images/makerspace-3.jpg" alt="Makerspace event photo 3"></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Popups: each opens when its #id is in the address bar -->
+  <div class="lightbox" id="photo-c1"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/community-1.jpg" alt="Community event photo 1"></div>
+  <div class="lightbox" id="photo-c2"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/community-2.jpg" alt="Community event photo 2"></div>
+  <div class="lightbox" id="photo-c3"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/community-3.jpg" alt="Community event photo 3"></div>
+  <div class="lightbox" id="photo-l1"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/live-music-1.jpg" alt="Live music event photo 1"></div>
+  <div class="lightbox" id="photo-l2"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/live-music-2.jpg" alt="Live music event photo 2"></div>
+  <div class="lightbox" id="photo-l3"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/live-music-3.jpg" alt="Live music event photo 3"></div>
+  <div class="lightbox" id="photo-m1"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/makerspace-1.jpg" alt="Makerspace event photo 1"></div>
+  <div class="lightbox" id="photo-m2"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/makerspace-2.jpg" alt="Makerspace event photo 2"></div>
+  <div class="lightbox lightbox--zoomed-out" id="photo-m3"><a class="lightbox__close" href="#closed" aria-label="Close"></a><a class="lightbox__x" href="#closed" aria-label="Close">×</a><img src="images/makerspace-3.jpg" alt="Makerspace event photo 3"></div>
+
+  <footer class="site-footer" style="--gap: 278px">
+    <div class="site-footer__inner">
+      <a class="to-top" href="#top" aria-label="Back to top"><span>&gt;</span></a>
+      <img class="footer-logo" src="images/logo-wordmark-footer.svg" alt="The Daily Round">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="team.html">Contact Us</a>
+        <a href="directory.html">Directory</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="footer-login" href="profile.html">Log In/Sign Up</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
